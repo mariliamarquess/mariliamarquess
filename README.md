@@ -6,10 +6,13 @@ Me chamo Marília Marques da Silva, tenho 19 anos e sou natural de Pernambuco. C
 
 <p>
   <a href="https://instagram.com/_m.ari_07">
-    <img src="https://img.shields.io/badge/Instagram-@_m.ari_07_-E4405F?style=for-the-badge&logo=instagram&logoColor=white">
+    <img src="https://img.shields.io/badge/_m.ari_07-E4405F?style=for-the-badge&logo=instagram&logoColor=white">
   </a>
-  <a href="www.linkedin.com/in/marília-m-943b8a2b1">
-    <img src="https://img.shields.io/badge/LinkedIn-Marília%20Marques-0077B5?style=for-the-badge&logo=linkedin&logoColor=white">
+    <a href="https://www.linkedin.com/in/marília-m-943b8a2b1">
+    <img src="https://img.shields.io/badge/-LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white">
+  </a>
+  <a href="mailto:mariliamarquesgus@gmail.com">
+    <img src="https://img.shields.io/badge/-Email-D14836?style=for-the-badge&logo=gmail&logoColor=white">
   </a>
 </p>
 
@@ -104,20 +107,7 @@ Me chamo Marília Marques da Silva, tenho 19 anos e sou natural de Pernambuco. C
 
 ### 📊 Estatísticas
 
-<p>
-  <img 
-    align="left" 
-    alt="GitHub Stats" 
-    height="200" 
-    style="padding-right: 10px;" 
-    src="https://github-readme-stats.vercel.app/api?username=mariliamarquess&show_icons=true&theme=tokyonight&include_all_commits=true&locale=pt-br" 
-  />
-
-<img 
-      align="left" 
-      alt="GitHub Stats" 
-      height="200" 
-      src="https://github-readme-stats.vercel.app/api/top-langs/?username=mariliamarquess&theme=tokyonight&layout=compact&custom_title=Tecnologias&langs_count=9" 
-  />
-
+<p align="center">
+  <img width="50%" src="https://github-readme-stats-sigma-five.vercel.app/api?username=mariliamarquess&show_icons=true&theme=tokyonight" />
+  <img width="40%" src="https://github-readme-stats-sigma-five.vercel.app/api/top-langs/?username=mariliamarquess&theme=tokyonight&layout=compact" />
 </p>
